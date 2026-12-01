@@ -29,8 +29,8 @@ onlyBuiltDependencies:
   - esbuild
 
 overrides:
-  cross-spawn: '>=7.1.0 <8'
-  react-router: '>=7.18.5 <8'
+  cross-spawn: '>=7.1.0 <9'
+  react-router: '>=7.18.5 <9'
   lucide-react: 1.84.0
   zod: 4.6.7
   body-parser: '>=2.4.0'
