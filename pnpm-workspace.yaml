@@ -30,7 +30,7 @@ onlyBuiltDependencies:
 
 overrides:
   cross-spawn: '>=7.1.0 <8'
-  react-router: '>=7.18.5'
+  react-router: '>=7.18.5 <8'
   lucide-react: 1.83.0
   zod: 4.6.7
   body-parser: '>=2.4.0'
