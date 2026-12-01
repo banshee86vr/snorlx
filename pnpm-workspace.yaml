@@ -29,7 +29,9 @@ onlyBuiltDependencies:
   - esbuild
 
 overrides:
-  lucide-react: 1.83.0
+  cross-spawn: '>=7.1.0 <8'
+  react-router: '>=7.18.5 <8'
+  lucide-react: 1.84.0
   zod: 4.6.7
   body-parser: '>=2.4.0'
   '@babel/core': '>=7.29.6 <9'
