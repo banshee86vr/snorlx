@@ -1,7 +1,7 @@
 # Build stage: use pnpm from repo root (build context must be repo root).
 # BUILDPLATFORM keeps the Node build native; the nginx stage stays per-arch.
 # Images are pinned by digest; Dependabot and Renovate move the digest when the tag moves.
-FROM --platform=$BUILDPLATFORM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS builder
+FROM --platform=$BUILDPLATFORM node:26-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS builder
 
 WORKDIR /app
 
@@ -32,7 +32,7 @@ RUN grep -qF '<base href="/" />' dist/index.html
 
 # Production stage: unprivileged nginx (listens on 8080, runs as uid 101, writes only under /tmp)
 # nginx/* is the current unprivileged registry; nginxinc/* has no 1.30.7.
-FROM nginx/nginx-unprivileged:stable-alpine@sha256:637c35e46af7bc0dd3d3bcf7162e004e13ab3b370fde7cd416e2ac410b5a985a
+FROM nginx/nginx-unprivileged:stable-alpine@sha256:46616058d7d2fc49ef4c690a474cff668ad5a97e161e1e76b71d66a764c24330
 
 USER root
 # Pull every package fix published since the base image was built
