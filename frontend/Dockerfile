@@ -32,7 +32,7 @@ RUN grep -qF '<base href="/" />' dist/index.html
 
 # Production stage: unprivileged nginx (listens on 8080, runs as uid 101, writes only under /tmp)
 # nginx/* is the current unprivileged registry; nginxinc/* has no 1.30.7.
-FROM nginx/nginx-unprivileged:stable-alpine@sha256:637c35e46af7bc0dd3d3bcf7162e004e13ab3b370fde7cd416e2ac410b5a985a
+FROM nginx/nginx-unprivileged:stable-alpine@sha256:46616058d7d2fc49ef4c690a474cff668ad5a97e161e1e76b71d66a764c24330
 
 USER root
 # Pull every package fix published since the base image was built
