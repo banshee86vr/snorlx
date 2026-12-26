@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.1](https://github.com/banshee86vr/snorlx/compare/v2.4.0...v2.4.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/google/go-github/v93 to v94 ([#446](https://github.com/banshee86vr/snorlx/issues/446)) ([c52ecd5](https://github.com/banshee86vr/snorlx/commit/c52ecd53c3e32ab8ef72a02986bf1c97b19ef170))
+
 ## [2.4.0](https://github.com/banshee86vr/snorlx/compare/v2.3.0...v2.4.0) (2026-11-27)
 
 
