@@ -16,7 +16,7 @@ import (
 	"snorlx/backend/internal/config"
 	"snorlx/backend/internal/models"
 
-	"github.com/google/go-github/v93/github"
+	"github.com/google/go-github/v94/github"
 	"github.com/rs/zerolog/log"
 	"golang.org/x/oauth2"
 	ghOAuth "golang.org/x/oauth2/github"
@@ -199,10 +199,9 @@ func (c *Client) ExchangeCode(ctx context.Context, code string) (*oauth2.Token, 
 
 // GetUserClient returns a GitHub client authenticated with a user token
 func (c *Client) GetUserClient(ctx context.Context, token *oauth2.Token) *github.Client {
-	ts := c.oauthConfig.TokenSource(ctx, token)
-	tc := oauth2.NewClient(ctx, ts)
-
-	opts := []github.ClientOptionsFunc{github.WithHTTPClient(tc)}
+	opts := []github.ClientOptionsFunc{
+		github.WithTokenSource(c.oauthConfig.TokenSource(ctx, token)),
+	}
 	if c.enterprise != nil {
 		opts = append(opts, github.WithEnterpriseURLs(c.enterprise.origin, c.enterprise.origin))
 	}
