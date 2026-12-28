@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.2](https://github.com/banshee86vr/snorlx/compare/v2.4.1...v2.4.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @fontsource-variable/inter to v6 ([#451](https://github.com/banshee86vr/snorlx/issues/451)) ([5957d2a](https://github.com/banshee86vr/snorlx/commit/5957d2a73ff79c2a11b09bd1dd3a9acddeea8c1d))
+
 ## [2.4.1](https://github.com/banshee86vr/snorlx/compare/v2.4.0...v2.4.1) (2026-12-26)
 
 
